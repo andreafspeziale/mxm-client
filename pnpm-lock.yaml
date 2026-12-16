@@ -59,7 +59,7 @@ importers:
         version: 20.2.1(@types/node@24.19.5)
       tap:
         specifier: ^21.1.3
-        version: 21.8.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(typescript@5.9.3)
+        version: 21.8.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(typescript@5.9.3)
       tsdown:
         specifier: ^0.23.0
         version: 0.23.10(typescript@5.9.3)
@@ -388,8 +388,8 @@ packages:
     resolution: {integrity: sha512-wgm9Ehl2jpeqP3zw/7mo3kRHFp5MEDhqAdwy1fTGkHAwnkGOVsgpvQhL8B5n1qlb01jV3n/bI0ZfZp5lWA1k4w==}
     engines: {node: '>=18.0.0'}
 
-  '@isaacs/nonrecursive-glob-match@1.0.3':
-    resolution: {integrity: sha512-SI7kyKHq4XXDRozw+r9GlRZkia1ZkFrpLW98r2IC2Bpr8YkFGE3fvjzmxCG0x78A++69HmDNrDvSMYBZmHGpKA==}
+  '@isaacs/nonrecursive-glob-match@1.1.0':
+    resolution: {integrity: sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==}
 
   '@isaacs/ts-node-temp-fork-for-pr-2009@10.9.7':
     resolution: {integrity: sha512-9f0bhUr9TnwwpgUhEpr3FjxSaH/OHaARkE2F9fM0lS4nIs2GNerrvGwQz493dk0JKlTaGYVrKbq36vA/whZ34g==}
@@ -413,8 +413,8 @@ packages:
     resolution: {integrity: sha512-+Sg6GCR/wy1oSmQDFq4LQDAhm3ETKnorxN+y5nbLULOR3P0c14f2Wurzj3/xqPXtasLFfHd5iRFQ7AJt4KH2cw==}
     engines: {node: '>=8'}
 
-  '@jridgewell/resolve-uri@3.1.2':
-    resolution: {integrity: sha512-bRISgCIjP20/tbWSPWMEi54QVPRZExkuD9lJL+UIxUKtwVJA8wW1Trb1jMs1RFXo1CBTNZ/5hpC9QvmKWdopKw==}
+  '@jridgewell/resolve-uri@3.1.3':
+    resolution: {integrity: sha512-lhTtjtoEArWBjismtfS761S9Hlyn+nIZqOZVYoZ1Xn82PMNMVnk+jj/NhC4fAXGTs7ydONcJiR5vyQBTMDu27g==}
     engines: {node: '>=6.0.0'}
 
   '@jridgewell/sourcemap-codec@1.6.0':
@@ -451,8 +451,8 @@ packages:
     resolution: {integrity: sha512-iVuTlG3ORq2iaVa1IWUxAO/jIp77tUKBhoMjuzYW2kL4MLN1bi/ofqkZ7D7OOwh8coAx1/S2ge0rMdGv8sLSOQ==}
     engines: {node: ^20.17.0 || >=22.9.0}
 
-  '@npmcli/promise-spawn@9.0.2':
-    resolution: {integrity: sha512-h7b1j0egrruBm/32eVA6/zMw5VJxxaB3vT+uVGGQ4SAAMrQVFHNuzL4+EAXn66j+huj0jApINc1fW3fC+kVoeA==}
+  '@npmcli/promise-spawn@9.0.3':
+    resolution: {integrity: sha512-86sDiFasOLpEf+gfe3QzaHeaEpdxpNt4JYjaLV9aRuBtUtXMAOvlPArGCGnNc/DX35etzvpK8L9vaoJc45xqQw==}
     engines: {node: ^20.17.0 || >=22.9.0}
 
   '@npmcli/redact@4.0.0':
@@ -677,156 +677,156 @@ packages:
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
 
-  '@tapjs/after-each@4.3.13':
-    resolution: {integrity: sha512-5X+QavkGT7yZ+w5nAgFH0kH6PgmjF7cVj30ebFSkezFpTpDlRjn5ORllq8bYAadcmW/lGgh7tiMWK94nDlF8EA==}
+  '@tapjs/after-each@4.3.14':
+    resolution: {integrity: sha512-mfF85T5BfL6331hSZczhwQ77Tr9ClmRJw8YhzABA/pMsIr5faSeXEGqb6ImQWPgtZW3GpKntEul9jPP8pIbNOA==}
     engines: {node: 20 || >=22}
     peerDependencies:
-      '@tapjs/core': 4.6.1
+      '@tapjs/core': 4.6.2
 
-  '@tapjs/after@3.3.13':
-    resolution: {integrity: sha512-hpuekuhtdcyHOu+O8fLlU7P+N6IhifnAXtZJn44x8L/M1C5AP3fUJx2ycSKqAkj+coTCWaU9GuWJSj+eGlVskQ==}
+  '@tapjs/after@3.3.14':
+    resolution: {integrity: sha512-pG6AxfAhjdZmvvP/MooJR+AoB7pciypaZI86KNdR/PiakX5tjkHP32fxVHZZIO/AXGn9CaBkzJAMvV4pIKmRkA==}
     engines: {node: 20 || >=22}
     peerDependencies:
-      '@tapjs/core': 4.6.1
+      '@tapjs/core': 4.6.2
 
-  '@tapjs/asserts@4.3.13':
-    resolution: {integrity: sha512-31Rs3NV/Y12YoHgk5GsOpoSHcv2CXuO4x4sCkDbxPaobrzhMSAUccYBg43Yce7853Qn6MUXfqBvRKQHfh8GQhA==}
+  '@tapjs/asserts@4.3.14':
+    resolution: {integrity: sha512-VbPAmYc97lQPjH6oi0k3HynfKX0Fi6cEkpWO7dh6wosZbg88CyPiKfJJQFFLIn5vkoEJVKJ9ErY2jNFDdVCo+Q==}
     engines: {node: 20 || >=22}
     peerDependencies:
-      '@tapjs/core': 4.6.1
+      '@tapjs/core': 4.6.2
 
-  '@tapjs/before-each@4.3.13':
-    resolution: {integrity: sha512-C3ONPuOP8ba29Kg2pWUGsruU/SlqW3kPS9bdd8f8arr44yUmTIQxhOUweIZO8MPSMvn+1gEUTAiB/UN9JNOTrA==}
+  '@tapjs/before-each@4.3.14':
+    resolution: {integrity: sha512-bt+P14b5Y7rFzc4CC6QPewVbNsIAmFGL8bidvcpqE/Ie+FaBNTuUMN54OFs0dfk3HPCAADLwukzD1rAxn/cRiA==}
     engines: {node: 20 || >=22}
     peerDependencies:
-      '@tapjs/core': 4.6.1
+      '@tapjs/core': 4.6.2
 
-  '@tapjs/before@4.3.13':
-    resolution: {integrity: sha512-5EkSAEGzmmmSLaAAw4AEoqTHIsz7ma3dHqWEi8dPofIgsX1IjXbDjb3PG15RNOzAwciZ/3JdmMN0nPs9CrHjCA==}
+  '@tapjs/before@4.3.14':
+    resolution: {integrity: sha512-gegpOwp71B6f02hApDOIbdt2xTiC9sEemCVGugAMNCl6hUGzqea6iE90GEGXUhRZdt9koZ177wpEQlkCSUgMUQ==}
     engines: {node: 20 || >=22}
     peerDependencies:
-      '@tapjs/core': 4.6.1
+      '@tapjs/core': 4.6.2
 
-  '@tapjs/chdir@3.3.13':
-    resolution: {integrity: sha512-sDBvYXxDIkUo4OMq8zRjcDGnvfhY3XfuX6/9JZzNTX/SbW74LQcbx0Rf9a6Ha91lDf7hEH7hwBjs95aWJJ5hFw==}
+  '@tapjs/chdir@3.3.14':
+    resolution: {integrity: sha512-Lw7Ds6seKsU3OoJe2DeFMSQX040T1fsA8M6/IDusHj/SVbi0a4rKhGA95OcTdV5Js7vnvRJzgdCO5W+asku19g==}
     engines: {node: 20 || >=22}
     peerDependencies:
-      '@tapjs/core': 4.6.1
+      '@tapjs/core': 4.6.2
 
-  '@tapjs/config@5.6.7':
-    resolution: {integrity: sha512-2kYUNifC9bW2qD2Lcj/MHUxceNFDqNs3AcrEKTHnhu0HY6aPRwt3722MuYNmqCJgdVbWBI8uv3YES6pp/ImFbA==}
+  '@tapjs/config@5.6.8':
+    resolution: {integrity: sha512-TKc2NLRYDempe9lhC0DwxnyvaHL7e9hUvcBjVr4sDPN16hZ/6aXNvQB2a4Znl9glPlZ+gAg+A0ii44kx/DJYNQ==}
     engines: {node: 20 || >=22}
     peerDependencies:
-      '@tapjs/core': 4.6.1
-      '@tapjs/test': 4.4.11
+      '@tapjs/core': 4.6.2
+      '@tapjs/test': 4.4.12
 
-  '@tapjs/core@4.6.1':
-    resolution: {integrity: sha512-EbrveUWunVGUUfuHCHTDm74J4gzyLLRatmH6xC4P3bzIzh+VSKWBNJT0x8pCdmbtl0WqLVAl9j7Ivuag/xVKsA==}
+  '@tapjs/core@4.6.2':
+    resolution: {integrity: sha512-o43tQnCZnucmcc3TCS0Hjid3U7FwV3Vue4pu2ZwUtdAk3/dRyvAL1KM+vzImo4Orp5vVoPPWlIrOApLXI0fbHQ==}
     engines: {node: 20 || >=22}
 
   '@tapjs/error-serdes@4.3.2':
     resolution: {integrity: sha512-NNJTvozk0rY4Vhf94SECEYSO38/eQvbZvZSrmzrmD2cj5YYx7l+7qQC0fcgYpIzwlA31kciesbhnV8rINiKejg==}
     engines: {node: 20 || >=22}
 
-  '@tapjs/filter@4.3.13':
-    resolution: {integrity: sha512-C5liQ1i64tnjSA48powHTi/kZvyP8JUmqWhcxnT/+lo3p1y7ZHemeCOSnqkl3nhP6eiNvrTj/tV61vQAy/4ttQ==}
+  '@tapjs/filter@4.3.14':
+    resolution: {integrity: sha512-klV+8PsyZavRoWU+as+B613+ZUEhE2m6ncwpeh+JxZOdS4eOD1WIJ+iqC5oJm3aqEdEk4M305KpPTbmWmwi5hQ==}
     engines: {node: 20 || >=22}
     peerDependencies:
-      '@tapjs/core': 4.6.1
+      '@tapjs/core': 4.6.2
 
-  '@tapjs/fixture@4.3.13':
-    resolution: {integrity: sha512-AdW3LQvf6Cr3mYtbhB5w+Z/9j1qA9EfCD3t07YdfiSnNQkgBzKtvM7bGiomW1cSzBZK/vQpvhCoc9cUvpROYQA==}
+  '@tapjs/fixture@4.3.14':
+    resolution: {integrity: sha512-tIBIl6dR3s36UvYtkdepXxNkkgtlf3I2Yrg4sJYuRiBXCHXCW3t/v12/E7+t8aNR3jqsHqMCpbIePxPpnQJ0qg==}
     engines: {node: 20 || >=22}
     peerDependencies:
-      '@tapjs/core': 4.6.1
+      '@tapjs/core': 4.6.2
 
-  '@tapjs/intercept@4.3.13':
-    resolution: {integrity: sha512-qWjm6F+YwDINiNM2ms6TpFvN3ajXXY8v65eTRa8e6YH7l6OyVCt/gDI034Y/+R++vng/MmkTeA5kLMlKPf7uFA==}
+  '@tapjs/intercept@4.3.14':
+    resolution: {integrity: sha512-Za2ptD/l1J1BuLffa5jxUa1fGdIBTSClkAJ+aJNf6vbE0QAupjTGiLUnUguylH/OJR/LGsybyF0ZyAS/D1k9EQ==}
     engines: {node: 20 || >=22}
     peerDependencies:
-      '@tapjs/core': 4.6.1
+      '@tapjs/core': 4.6.2
 
-  '@tapjs/mock@4.4.11':
-    resolution: {integrity: sha512-4eyOJDj0VtrJfoUr+UdDiqbLzrmPmDUyqbDF30t1upM/d6zXXppyHRYtHjEGeHBYHW3YJkFnFO7HnUsMkfgKdA==}
+  '@tapjs/mock@4.4.12':
+    resolution: {integrity: sha512-Cp/Nrgc+D7a/B5exIdVDawi3enzWjvVQ8PSGVwkT4/WbqS/QUUspfnQVBe+aCv8/E22+XtDaqdh1ZtxzIFXDMQ==}
     engines: {node: 20 || >=22}
     peerDependencies:
-      '@tapjs/core': 4.6.1
+      '@tapjs/core': 4.6.2
 
-  '@tapjs/node-serialize@4.3.13':
-    resolution: {integrity: sha512-o0xjo3UzPZTl968zKWYjpc80hn1yOX7NqMCIJsjtxp5Oy57oMRw5G2mRcO1znOGV5HOturUUW3Vt8PRgKhajZQ==}
+  '@tapjs/node-serialize@4.3.14':
+    resolution: {integrity: sha512-01gvyw3HLBtg2upYXPW5yu1kD7obcoHkCVrrPc8KxBJNno0XqK41iVtIad1o+y+C+1L1R3XnbL5mAYPHh+SABg==}
     engines: {node: 20 || >=22}
     peerDependencies:
-      '@tapjs/core': 4.6.1
+      '@tapjs/core': 4.6.2
 
-  '@tapjs/processinfo@3.1.12':
-    resolution: {integrity: sha512-ZkYxCTEDL2ZEvvPHyZK1kvqm1t5mjRrwaGKRGFAhKh/qqaSSklk7fasqpX6fE4XLYpGf4J01C/sMztz+DkY0dg==}
+  '@tapjs/processinfo@3.1.13':
+    resolution: {integrity: sha512-G5Qq1c6XkkOy59jJprcDSSI5xhDqK9eXVTly+BFAqum65ebW50fRdeTP+KKFE2ALkodQa87ajUPpCB71muaVyA==}
     engines: {node: '>=16.17'}
 
-  '@tapjs/reporter@4.5.1':
-    resolution: {integrity: sha512-jeKY2FWbrXTjtZ3vbLVMEkjva+Feys0asv2aHxbwphXPzM1QXxbk7p0+goQh99FLgyERu7CtEy94EkFKVngivg==}
+  '@tapjs/reporter@4.5.2':
+    resolution: {integrity: sha512-btPINXXs0FYtZS2fHjY9XorjcA9CcJOUrtl8ErOHgNvEpyKLqqaGh7J9bF8+Ehd55qJkMhi4UuXC/5byJ0XKcQ==}
     engines: {node: 20 || >=22}
     peerDependencies:
-      '@tapjs/core': 4.6.1
+      '@tapjs/core': 4.6.2
 
-  '@tapjs/run@4.5.11':
-    resolution: {integrity: sha512-tOXJtNX9FGw7XFJJU1+yVeZU/wFTsUmMkrXB0qcBm7qQlWKZy4tfXgaT13wETqufFTIZaq6zkEBU0GlufM+aOA==}
+  '@tapjs/run@4.5.12':
+    resolution: {integrity: sha512-ZZRP/QnvPgxJVJ9FnPW//kN6wK25kEHXiEpca5DgRmG6iK6/Qc1laCSd+eGqyRKSUhoXq5hCJC+OGVysFfplSw==}
     engines: {node: 20 || >=22}
     hasBin: true
     peerDependencies:
-      '@tapjs/core': 4.6.1
+      '@tapjs/core': 4.6.2
 
-  '@tapjs/snapshot@4.3.13':
-    resolution: {integrity: sha512-7LaYkjJ7Oe363ZRQ+xs9KwnVmhns8guNLOFzNEjPoSHENW/NJGj32dpPqNc8JFMb5LiQb6UKSAcR/14mFjr2Uw==}
+  '@tapjs/snapshot@4.3.14':
+    resolution: {integrity: sha512-+rY9R6Q4tSu9w97zMX805Q+lJ1cQlnsX15rhfiHXquUndPaxLsD/TGiHKBxwT0phQbJqKbYyp9ypg3Fyf21gQg==}
     engines: {node: 20 || >=22}
     peerDependencies:
-      '@tapjs/core': 4.6.1
+      '@tapjs/core': 4.6.2
 
-  '@tapjs/spawn@4.3.13':
-    resolution: {integrity: sha512-CgRUFWbg7a9q5jdkx4MswFwy9Eo6NTXBVIJUccwH8BCSd0ETSv7ig9RwxC/HhKuMvfMw17IO9G1v5e4vTAkBCQ==}
+  '@tapjs/spawn@4.3.14':
+    resolution: {integrity: sha512-ZY/oyOHxBDMiwN67Egw7E8hhWdBcZYl47R9ci5x+dvLRl6oXg+2ZGy5Mkijieftzosm5gnJ9jPfU2F9q1L0f1A==}
     engines: {node: 20 || >=22}
     peerDependencies:
-      '@tapjs/core': 4.6.1
+      '@tapjs/core': 4.6.2
 
   '@tapjs/stack@4.3.3':
     resolution: {integrity: sha512-7T64b+OIyU0WitBzu8ksfwt+EvtSrh6aHYhQD0lImrDqxw2Jdwvd43F6sEFXiAA+sO/d0ERUn+OJW3zYNpygTg==}
     engines: {node: 20 || >=22}
 
-  '@tapjs/stdin@4.3.13':
-    resolution: {integrity: sha512-1I0iXEUGh8qwq0CdQuJWZWlyPteWAyYlIb71SamybWjMxJjBD/5pPgpVSbNGI738DTNFnSXSus7cYTvazXh+VA==}
+  '@tapjs/stdin@4.3.14':
+    resolution: {integrity: sha512-2ZtIXq6meN2h2WjSsYU9NXDeQAmkp7UoVtoB7TclTLCyN8RrVLTTBQIRMuvlLjXmZOIyJAoEkyZd/weRGkmKHQ==}
     engines: {node: 20 || >=22}
     peerDependencies:
-      '@tapjs/core': 4.6.1
+      '@tapjs/core': 4.6.2
 
-  '@tapjs/test@4.4.11':
-    resolution: {integrity: sha512-UqNpKdWQ2GjnE0iU0c6ZLqB8FtQWu8G0GfwpyRvizmdjoFfAMSJcy9VNkEY0vMcxq3plJrHSYmONMLdj1dwwaw==}
+  '@tapjs/test@4.4.12':
+    resolution: {integrity: sha512-4uOIdWLIjA/EgQELOnISUG6mi9PLD0wX7OGUzCPxCfg5XpAPWoPnuAEsO91pcKMRgI1yZCrLYw95g8XlAnHpsA==}
     engines: {node: 20 || >=22}
     hasBin: true
     peerDependencies:
-      '@tapjs/core': 4.6.1
+      '@tapjs/core': 4.6.2
 
-  '@tapjs/typescript@3.5.13':
-    resolution: {integrity: sha512-yhfJnc3HTupP/Bj75bIEr47qLYcQ8jkCT11loMnS9JM2gnhC3s1Ks6F7M6bWhuTCXjZNVHwglkfIPAJiNzZCAA==}
+  '@tapjs/typescript@3.5.14':
+    resolution: {integrity: sha512-SkTSsenExSxQPNu29RtyQ3hRn6vspW67SZhbKd5gLn9dheM+lWAozkBQIgpELUGmm4gBjZUmVSt0tNhd2cHKiA==}
     engines: {node: 20 || >=22}
     peerDependencies:
-      '@tapjs/core': 4.6.1
+      '@tapjs/core': 4.6.2
 
-  '@tapjs/worker@4.3.13':
-    resolution: {integrity: sha512-i7+rL1e2h/OER1sct9dfJZ6c4bRdUjfFGK5e/FjTEMMWxvsoX0r1a+1VZGkvbpOP46E8WU/d5IpnzNc7iIoXiA==}
+  '@tapjs/worker@4.3.14':
+    resolution: {integrity: sha512-Iz1kcwvHpACl4yyRJNRX3k2UcBKfIavElUNVK3JfQCKObkBOU8jTMsQoLevfUpUnEacpz4JSS+6xnzB3ZxgADQ==}
     engines: {node: 20 || >=22}
     peerDependencies:
-      '@tapjs/core': 4.6.1
+      '@tapjs/core': 4.6.2
 
-  '@tsconfig/node14@14.1.9':
-    resolution: {integrity: sha512-LJcGO+hCMHqM+ZkqbLrIvhm7aIZDyFUFHDI3xLhrOI+iXHh+BooSlCgK8QevDIOjjuliNNI4/KeZFSRXOCnNKQ==}
+  '@tsconfig/node14@14.1.10':
+    resolution: {integrity: sha512-9b+RBUsLHwnJgBsVIpH147+J7MVsP9pU1RvJl1352HkmtnES4AaDJrVd94YhUtNg+NaGyoOejWq5o7T++0wPhg==}
 
-  '@tsconfig/node16@16.1.9':
-    resolution: {integrity: sha512-vzI9adb8N9w0/LS15qTfOAdi+QndGxjhOr7mXOrZ/aqCnkVvjc7O5k9uSyhf+Yb+5E3+17valm7CNscs5QNkmg==}
+  '@tsconfig/node16@16.1.10':
+    resolution: {integrity: sha512-gC97BKqPKPeIueEiXs1xdmlPlnX5NBwf95z2VXzR7+ff4O3nakPt0yBaCiuFDNUuVnJVrDs0GEbX+lUP4iyfWQ==}
 
-  '@tsconfig/node18@18.2.7':
-    resolution: {integrity: sha512-UyenTORreCUh8MKh2qbLGGHTRrxjBbSwvX0ZoWs6Jx1jrNS62PXEA3+VaLvmb0YDQrgGU3v3h7zB9Xs/BN1ozg==}
+  '@tsconfig/node18@18.2.8':
+    resolution: {integrity: sha512-bxn9vGVfFpyb0cv2JMvTdcfC16kiJy+4p88Ffi9vb4FAmNvhMiMW4BjMlVGEUvrtgDe9DcxPDAoOAcFJBW96IA==}
 
-  '@tsconfig/node20@20.1.10':
-    resolution: {integrity: sha512-5OZgdnxbFuvwm05iVwPXMU5/7iPuVDDZzAnxPDLj+kjN7fwQZSSVgHQhKTNkBPOO6Qef2D5MxPAoPLCGqE2VuQ==}
+  '@tsconfig/node20@20.1.11':
+    resolution: {integrity: sha512-QVKMhWQl38o/z1+O6xAFjpYhmUi6a/WLuCDiwKOmRSw8MaI/RrV7LwQAjl87cX0GUdu3c0kzmIsOaycXko+iHQ==}
 
   '@tsconfig/node24@24.0.6':
     resolution: {integrity: sha512-/SK4JuydRQLGSCq7+hbiQ8fdAVR4Suv5EcBvkIAG3zo3GbXQvGoSclz4olL12Ar4OpH8gwGYJ67P4wwQqBRxKw==}
@@ -943,8 +943,8 @@ packages:
     resolution: {integrity: sha512-HEHNfbars9v4pgpW6SO1KSPkfoS0xVOM/9UzkJltjlsHZmJasxg8aXkuZa7SMf8vKGIBhpUsPluQSqhJFCqebw==}
     engines: {node: '>=0.4.0'}
 
-  acorn@8.19.0:
-    resolution: {integrity: sha512-oJlA3XiRm7Cyk6qFD2Jn8ak9B7jSy0qy00ADO3+8dpT0LSjFihQYv4C02LFCSYJV3Q37xYwwRy5m+IpIiUzqWw==}
+  acorn@8.19.2:
+    resolution: {integrity: sha512-UlXz1bm+5jr58+6wbIbp2doUeFW8j+aQzLQjdP5o3jymYJ4GzQcYgqEKrMXG+4GSaQ3UB6pF6TmtxQwLmLq6gA==}
     engines: {node: '>=0.4.0'}
     hasBin: true
 
@@ -1018,8 +1018,8 @@ packages:
   before-after-hook@4.0.0:
     resolution: {integrity: sha512-q6tR3RPqIB1pMiTRMFcZwuG5T8vwp+vUvEG0vuI6B+Rikh5BfPp2fQ82c925FOs+b0lcFQ8CFrL+KbilfZFhOQ==}
 
-  brace-expansion@5.0.12:
-    resolution: {integrity: sha512-YovQ3rzhaLMIrDjNDMkNS01tea93qhEhG5xy8f6+R0l+dw3Ki+5sCoIoI942iuLZTHWogWktgwVDhU09iNEimQ==}
+  brace-expansion@5.1.4:
+    resolution: {integrity: sha512-67xbBmHsLUybwUsV3GakzDq/IcaE7bdwqj3BVasf47RkxthHS8jWUTDVydoODGiIUJbsgqDlII9SAIA83YlfHQ==}
     engines: {node: 20 || >=22}
 
   buffer-from@1.1.2:
@@ -1224,8 +1224,8 @@ packages:
       typescript:
         optional: true
 
-  cross-spawn@7.0.6:
-    resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   data-uri-to-buffer@7.0.0:
@@ -1305,8 +1305,8 @@ packages:
   es-toolkit@1.47.0:
     resolution: {integrity: sha512-n1GuoD0WEQZMBk5tttoZSqwgyLx01oqa5XsBmCHwPyNe1S9jPBEmtR2pSgp2kJuWE3ciFZ6yRHmY4pM4C3OOkw==}
 
-  es-toolkit@1.53.1:
-    resolution: {integrity: sha512-VhMc6IXmexu8iYFfL2aaAww6IvJTdHlqBLruLoEUs33YD4IcP5DdZcLOybMsMmmLsiy1c8PsiLsrM0DdIuuRUA==}
+  es-toolkit@1.54.0:
+    resolution: {integrity: sha512-FJGi3boRWj37yPXkjLxSJnz0NZoDrBZbmWFz1EBu4bi57oeiOubUrucPwm4TEF4z5G4RIfD28utqMrXa/evTNQ==}
 
   escalade@3.2.0:
     resolution: {integrity: sha512-WUj2qlxaQtO4g6Pq5c29GTcWGDyd8itL8zTlipgECz3JesAiiOKotd8JU6otB3PACgG6xkJUyVhboMS+bje/jA==}
@@ -1436,21 +1436,25 @@ packages:
   git-url-parse@16.1.0:
     resolution: {integrity: sha512-cPLz4HuK86wClEW7iDdeAKcCVlWXmrLpb2L+G9goW0Z1dtpNS6BXXSOckUTlJT/LDQViE1QZKstNORzHsLnobw==}
 
-  glob@13.0.6:
-    resolution: {integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==}
+  glob@13.0.7:
+    resolution: {integrity: sha512-wfsFgXQ8A3SEI9XGf7Nl3Y9l7ffSrGh7SUCT7vU/2CzYPep9kjxAn1S40F9OPKxAMGCVl7HtNlJhrCJUeUq83g==}
     engines: {node: 18 || 20 || >=22}
     deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
-  glob@14.0.3:
-    resolution: {integrity: sha512-A1vjIwC3qpdCso45Iw127gnp7sPhqgY8lUQhDrArIs+GbmfaaVPFuoyy7WyLT9EPZCRZ7j7aLdwUhQmHWesEow==}
+  glob@14.0.9:
+    resolution: {integrity: sha512-b/6Wnp44YaDWEjgsUduPeOq2X/1/ZvhRpSOwKI5+QpCtLKGpCydMXuQDcmiqFOVosTOoI+g7vXwZrmpz9bU9Lw==}
     engines: {node: 18 || 20 || >=22}
+
+  glob@15.0.5:
+    resolution: {integrity: sha512-mjC33OaVpvGP6fgQfG4IC/NdDnC50EgW0mTvOqMdW43l8UW7tU5iSUEhR8YgZ3z8lEiCCJKVocWcTmQgpnLIzw==}
+    engines: {node: 20 || >=22}
 
   global-directory@5.0.0:
     resolution: {integrity: sha512-1pgFdhK3J2LeM+dVf2Pd424yHx2ou338lC0ErNP2hPx4j8eW1Sp0XqSjNxtk6Tc4Kr5wlWtSvz8cn2yb7/SG/w==}
     engines: {node: '>=20'}
 
-  graceful-fs@4.2.11:
-    resolution: {integrity: sha512-RbJ5/jmFcNNCcDV5o9eTnBLJ/HszWV0P73bc+Ff4nS/rJj+YaS6IGyiOL0VoBYX+l1Wrl3k63h/KrH+nhJ0XvQ==}
+  graceful-fs@4.2.12:
+    resolution: {integrity: sha512-iuyGF2E4oafQfPsRrG2wtY2ILupMhvtdrhzrxB+0VcjsPpSPttpfYdjnGFGsTi5MaJFjI1jOKHPQ6UTbTj9TAw==}
 
   handlebars@4.7.9:
     resolution: {integrity: sha512-4E71E0rpOaQuJR2A3xDZ+GM1HyWYv1clR58tC8emQNeQe3RH7MAzSbat+V0wG78LQBo6m6bzSG/L4pBuCsgnUQ==}
@@ -1550,8 +1554,8 @@ packages:
     resolution: {integrity: sha512-/+S6j4E9AHvW9SWMSEY9Xfy66O5PWvVEJ08O0y5JGyEKQpojb0K0GKpz/v5HJ/G0vi3D2sjGK78119oXZeE0qA==}
     engines: {node: '>= 12'}
 
-  ip-address@10.7.6:
-    resolution: {integrity: sha512-00LYkM6byILa9eQIx6qoaXCM40xTLd56AZ4vyaPW3YTyb49VZYPo5xsiAq4tuQ54GH4R7gVdYScJ1B7B77PuTg==}
+  ip-address@10.7.7:
+    resolution: {integrity: sha512-He15rAs4jip5AEAz7XM9L+S6Y8LBMIDj6YewbYuJfmDnOCKWb+3TLOGnHFBTAIW7wpm5ohtZ+Xyo5PEaG+O2vQ==}
     engines: {node: '>= 12'}
 
   is-actual-promise@1.0.2:
@@ -1729,8 +1733,8 @@ packages:
   lru-cache@10.4.3:
     resolution: {integrity: sha512-JNAzZcXrCt42VGLuYz0zfAzDfAvJWW6AfYlDBQyDV5DClI2m5sAmK+OIO7s59XfsRsWHp02jAJrRadPRGTt6SQ==}
 
-  lru-cache@11.5.3:
-    resolution: {integrity: sha512-U4N8FgzmWxc8k1VH8Kr6lQg18U7Fjvby6wXHVRX/ZZ7IwWbRMgrRbP0Wrb5q5NVinryp4SQampHKdvtecItxUg==}
+  lru-cache@11.6.0:
+    resolution: {integrity: sha512-YkzBl7mf6lJnQyG73hQg/cP4ScPVne3glI5MWlBRdHawpugolNHSQE6hQQ98JhSLldiMpC0JC38DUgZsKqXrDQ==}
     engines: {node: 20 || >=22}
 
   lru-cache@7.18.3:
@@ -1776,8 +1780,8 @@ packages:
     resolution: {integrity: sha512-vpLQEs+VLCr1nU0BXS07maYoFwlDAH0gngQuuttxIwutDFEMHq2blX+8vpgxDdK3J1PwjCJiep77OitTZ4Ll1A==}
     engines: {node: 18 || 20 || >=22}
 
-  minimatch@11.0.4:
-    resolution: {integrity: sha512-/UJ1dEoVQTjPNDh6SGlUo+ueLMmoHTas4q+8yaAR/5t6nLAIiBDJtoYUh20IYleix7ehiQkgczb84PE3uzHkxg==}
+  minimatch@11.0.13:
+    resolution: {integrity: sha512-TWcAlkmh2ownNpGJH476QHAIPg4OOf/tp1RsGS6xsvdc9xmrhRvImOZamqTrcW6z22e/DAuMnGwGPS0loIE88w==}
     engines: {node: 20 || >=22}
 
   minimist@1.2.8:
@@ -1938,8 +1942,8 @@ packages:
     resolution: {integrity: sha512-LaNjtRWUBY++zB5nE/NwcaoMylSPk+S+ZHNB1TzdbMJMny6dynpAGt7X/tl/QYq3TIeE6nxHppbo2LGymrG5Pw==}
     engines: {node: '>=10'}
 
-  p-map@7.1.1:
-    resolution: {integrity: sha512-6Lh3jQPLthYujSrlw6ccWXBGZTkoTCz27Hd92g79LH/kjAbgoEu0t442cCCNbegPSJsA0lwDX8z0bcKtkpA32g==}
+  p-map@7.1.2:
+    resolution: {integrity: sha512-pwkZBFsy3HUZPeQjWLqYeSxW7tZS+3sCitdRIaEgnib19IJOsZIlNfsKr7yHr9pYpJQTbTkzboRLvngjgjv7ag==}
     engines: {node: '>=18'}
 
   pac-proxy-agent@8.0.0:
@@ -1955,8 +1959,8 @@ packages:
   package-json-from-dist@1.0.1:
     resolution: {integrity: sha512-UEZIS3/by4OC8vL3P2dTXRETpebLI2NiI5vIrjaD/5UtrkFX/tNbwjTSRAGC/+7CAo2pIcBaRgWmcBBHcsaCIw==}
 
-  pacote@21.5.2:
-    resolution: {integrity: sha512-rifBXawDMv3nLvABWr1kTpSk0UjeglTT4Vt9t8nU9xSnfdZcCTy+FOjO6TgXWAS77lIfbZlRkl2eKQcdY0++jA==}
+  pacote@21.5.3:
+    resolution: {integrity: sha512-XAHnxRzERPW/Y3sLaCgfUVdfP5Di1K0wiUWsDaK4reodu20Kl0pVZcw8Mdd2LaLsUpot6YLVOEgmIqMEL9Tjog==}
     engines: {node: ^20.17.0 || >=22.9.0}
     hasBin: true
 
@@ -1991,9 +1995,13 @@ packages:
     resolution: {integrity: sha512-3O/iVVsJAPsOnpwWIeD+d6z/7PmqApyQePUtCndjatj/9I5LylHvt5qluFaBT3I5h3r1ejfR056c+FCv+NnNXg==}
     engines: {node: 18 || 20 || >=22}
 
-  path-scurry@3.0.0:
-    resolution: {integrity: sha512-1pTbQqH1wIwMi/eleQ5leFTTCkzFsPcgXNjwOA8YGGW/W4/kHT3dssE7Z6NH+zuqNLOzOB0uaD61yl7cAcVhgg==}
+  path-scurry@3.0.3:
+    resolution: {integrity: sha512-Ie3c3F+7WJOUCr0r8V8uEunY5Sj4PGFDoBZvFw7JmHJs/+H5GZK+GsIM8tHMcZy7c27Zj+U1NOcVzqlC7tBJpg==}
     engines: {node: 18 || 20 || >=22}
+
+  path-scurry@4.1.2:
+    resolution: {integrity: sha512-oq4e9nNEdqaaFQVKfx2agcXj8kQbUq0R3dHXYuI5vOUfDKgCamsNKqvpeEaCTJa2MkYSvsfH9s2RH0CSIzoBug==}
+    engines: {node: 20 || >=22}
 
   pathe@2.0.3:
     resolution: {integrity: sha512-WUjGcAqP1gQacoQe+OBJsFA7Ld4DyXuUIjZ5cc75cLHvJ7dtNsTugphxIADwspS+AraAUePCKrSVtPLFj/F88w==}
@@ -2167,8 +2175,8 @@ packages:
   rfdc@1.4.1:
     resolution: {integrity: sha512-q1b3N5QkRUWUl7iyylaaj3kOpIT0N2i9MqIEQXP73GVsN9cw3fdx8X63cEmWhJGi2PPCF23Ijp7ktmd39rawIA==}
 
-  rimraf@6.1.4:
-    resolution: {integrity: sha512-Fk3reQDVPZUMbEm7Zwxz03BWQMW3V5buSk9aU8OckTrO8A1nQtbqvYsAantGNermwsIsXcuOBqcoJ3HuMELctw==}
+  rimraf@6.1.5:
+    resolution: {integrity: sha512-gcNfGUwu0LdM82sEP6J43BqBEtmPXbUEFRqLx44N5QuWI/juZWh78V6op/0LAO0oEZF11+4niWgJqpzKdmpQVw==}
     engines: {node: 20 || >=22}
     hasBin: true
 
@@ -2274,8 +2282,8 @@ packages:
     resolution: {integrity: sha512-fFlbMlfsXhK02ZB8aZY7Hwxh/IHBV9b1Oq9bvBk6tkFWXvdAxUgA0wbw/NYR5liU3Y5+KI6U4FH3kYJt9QYv0w==}
     engines: {node: '>= 14'}
 
-  socks@2.8.10:
-    resolution: {integrity: sha512-e0VyvkVTwVYViNovRkZ9aodhxVlyoMn7eJhVUPxZ+eK9P/7CBkxvvsBOHqFPEH416726W8tLXXXjKwqgTErrCQ==}
+  socks@2.8.11:
+    resolution: {integrity: sha512-2H/uQ7+SNP0hK16RorTak0mWrFoqo4AnAVGSUl2dT07obgWdWt9grml+VDl1LklgUOPWM4Abo0u86Cvp8vFjYw==}
     engines: {node: '>= 10.0.0', npm: '>= 3.0.0'}
 
   socks@2.8.9:
@@ -2376,13 +2384,13 @@ packages:
     resolution: {integrity: sha512-03mQI7QhfVZHJqGgFyxNTgUbgsG41ZzpWSb7k1Gangmf9hF71Jpb0Fczs7KtOdUDaHx+KxlPUdM2pQJaijebGA==}
     engines: {node: 20 || >=22}
 
-  tap@21.8.1:
-    resolution: {integrity: sha512-m/oyskpz07H5hbHPrHGiZvbCDNOCD7ig8Urgs3EqvUzpBUc4fLnlCLTzWq4S0qtTGYxl9YsRQy8wanM0ykr6cA==}
+  tap@21.8.2:
+    resolution: {integrity: sha512-StZxz+TJ7b5IQXEwMkPhUndneUak+BElgu4g41CQMzs2qGB7k1zYw+BjJafN7yvB1tGUQZ6eTt5ftHB/hrmm2Q==}
     engines: {node: 20 || >=22}
     hasBin: true
 
-  tar@7.5.22:
-    resolution: {integrity: sha512-MFO/QzvtAOmJbkhOaCTvbGcFN9L9b+JunIsDwaKljSOdcLMea3NJ1k9Usz/rjdfSXTq4dfzfeS7W4p4YOAAHeA==}
+  tar@7.5.24:
+    resolution: {integrity: sha512-to/OxuCk5DeVONcjjODT7aeoRq5NIPPlfPc0tNML+wLlnf6u5BcJz97Uukv3pT3jzorkFhUevylkAiBr+ZmV2w==}
     engines: {node: '>=18'}
 
   tcompare@9.3.2:
@@ -2578,8 +2586,8 @@ packages:
     resolution: {integrity: sha512-42AtmgqjV+X1VpdOfyTGOYRi0/zsoLqtXQckTmqTeybT+BDIbM/Guxo7x3pE2vtpr1ok6xRqM9OpBe+Jyoqyww==}
     engines: {node: '>=18'}
 
-  ws@8.22.1:
-    resolution: {integrity: sha512-oyL6OPYme/CmiFvNuGzeoxCJ4nOrZE2O1FwM9MWM1AsGri6nLXB2pg+lNA8aLeXMSav0J6eIVS1j6vUPzUtK9g==}
+  ws@8.23.2:
+    resolution: {integrity: sha512-k8Zc7HsqpROHbKpQHKLrwhmxCjtQjinQaM0+9KTmMvwl+kKvLKS3DZWvJYcBVcc1bRX0lo9T0zgVwmmclQ9V7g==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -2633,8 +2641,8 @@ packages:
     resolution: {integrity: sha512-7dSzzRQ++CKnNI/krKnYRV7JKKPUXMEh61soaHKg9mrWEhzFWhFnxPxGl+69cD1Ou63C13NUPCnmIcrvqCuM6w==}
     engines: {node: '>=12'}
 
-  yargs@18.2.0:
-    resolution: {integrity: sha512-9OpKOLeaoNFecEp7P6iYbzze/5CqWoH7N3SMs/6y1XF4nMvFMspEGZzJ6uFi9MmQwXhyzqYoSEKO3tvA3Z/o2w==}
+  yargs@18.2.1:
+    resolution: {integrity: sha512-0jkW1G4tKoGBS83KX29iv8yjnnfWi2mpl/llURSvX+ldzzowcb7yfhGNWtoInymcYjRSqh1n/ZfcuJZoc/fZfQ==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=23}
 
   yocto-queue@0.1.0:
@@ -2978,17 +2986,17 @@ snapshots:
     dependencies:
       minipass: 7.1.3
 
-  '@isaacs/nonrecursive-glob-match@1.0.3': {}
+  '@isaacs/nonrecursive-glob-match@1.1.0': {}
 
   '@isaacs/ts-node-temp-fork-for-pr-2009@10.9.7(@types/node@24.19.5)(typescript@5.9.3)':
     dependencies:
       '@cspotcode/source-map-support': 0.8.1
-      '@tsconfig/node14': 14.1.9
-      '@tsconfig/node16': 16.1.9
-      '@tsconfig/node18': 18.2.7
-      '@tsconfig/node20': 20.1.10
+      '@tsconfig/node14': 14.1.10
+      '@tsconfig/node16': 16.1.10
+      '@tsconfig/node18': 18.2.8
+      '@tsconfig/node20': 20.1.11
       '@types/node': 24.19.5
-      acorn: 8.19.0
+      acorn: 8.19.2
       acorn-walk: 8.3.5
       arg: 4.1.3
       diff: 4.0.4
@@ -3002,18 +3010,18 @@ snapshots:
 
   '@istanbuljs/schema@0.1.6': {}
 
-  '@jridgewell/resolve-uri@3.1.2': {}
+  '@jridgewell/resolve-uri@3.1.3': {}
 
   '@jridgewell/sourcemap-codec@1.6.0': {}
 
   '@jridgewell/trace-mapping@0.3.31':
     dependencies:
-      '@jridgewell/resolve-uri': 3.1.2
+      '@jridgewell/resolve-uri': 3.1.3
       '@jridgewell/sourcemap-codec': 1.6.0
 
   '@jridgewell/trace-mapping@0.3.9':
     dependencies:
-      '@jridgewell/resolve-uri': 3.1.2
+      '@jridgewell/resolve-uri': 3.1.3
       '@jridgewell/sourcemap-codec': 1.6.0
 
   '@npmcli/agent@4.0.2':
@@ -3021,7 +3029,7 @@ snapshots:
       agent-base: 7.1.4
       http-proxy-agent: 7.0.2
       https-proxy-agent: 7.0.6
-      lru-cache: 11.5.3
+      lru-cache: 11.6.0
       socks-proxy-agent: 8.0.5
     transitivePeerDependencies:
       - supports-color
@@ -3033,9 +3041,9 @@ snapshots:
   '@npmcli/git@7.0.2':
     dependencies:
       '@gar/promise-retry': 1.0.3
-      '@npmcli/promise-spawn': 9.0.2
+      '@npmcli/promise-spawn': 9.0.3
       ini: 6.0.0
-      lru-cache: 11.5.3
+      lru-cache: 11.6.0
       npm-pick-manifest: 11.0.3
       proc-log: 6.1.0
       semver: 7.8.6
@@ -3051,14 +3059,14 @@ snapshots:
   '@npmcli/package-json@7.0.5':
     dependencies:
       '@npmcli/git': 7.0.2
-      glob: 13.0.6
+      glob: 13.0.7
       hosted-git-info: 9.0.3
       json-parse-even-better-errors: 5.0.0
       proc-log: 6.1.0
       semver: 7.8.6
       spdx-expression-parse: 4.0.0
 
-  '@npmcli/promise-spawn@9.0.2':
+  '@npmcli/promise-spawn@9.0.3':
     dependencies:
       which: 6.0.1
 
@@ -3068,7 +3076,7 @@ snapshots:
     dependencies:
       '@npmcli/node-gyp': 5.0.0
       '@npmcli/package-json': 7.0.5
-      '@npmcli/promise-spawn': 9.0.2
+      '@npmcli/promise-spawn': 9.0.3
       node-gyp: 12.4.0
       proc-log: 6.1.0
 
@@ -3253,19 +3261,19 @@ snapshots:
 
   '@standard-schema/spec@1.1.0': {}
 
-  '@tapjs/after-each@4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))':
+  '@tapjs/after-each@4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))':
     dependencies:
-      '@tapjs/core': 4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@tapjs/core': 4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       function-loop: 4.0.0
 
-  '@tapjs/after@3.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))':
+  '@tapjs/after@3.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))':
     dependencies:
-      '@tapjs/core': 4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@tapjs/core': 4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       is-actual-promise: 1.0.2
 
-  '@tapjs/asserts@4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@tapjs/asserts@4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
-      '@tapjs/core': 4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@tapjs/core': 4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@tapjs/stack': 4.3.3
       is-actual-promise: 1.0.2
       tcompare: 9.3.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -3274,35 +3282,35 @@ snapshots:
       - react
       - react-dom
 
-  '@tapjs/before-each@4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))':
+  '@tapjs/before-each@4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))':
     dependencies:
-      '@tapjs/core': 4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@tapjs/core': 4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       function-loop: 4.0.0
 
-  '@tapjs/before@4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))':
+  '@tapjs/before@4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))':
     dependencies:
-      '@tapjs/core': 4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@tapjs/core': 4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       is-actual-promise: 1.0.2
 
-  '@tapjs/chdir@3.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))':
+  '@tapjs/chdir@3.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))':
     dependencies:
-      '@tapjs/core': 4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@tapjs/core': 4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
 
-  '@tapjs/config@5.6.7(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@tapjs/test@4.4.11(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))':
+  '@tapjs/config@5.6.8(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@tapjs/test@4.4.12(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))':
     dependencies:
-      '@tapjs/core': 4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@tapjs/test': 4.4.11(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@tapjs/core': 4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@tapjs/test': 4.4.12(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       chalk: 5.6.2
       jackspeak: 4.2.3
       polite-json: 5.0.0
       tap-yaml: 4.4.2
       walk-up-path: 4.0.0
 
-  '@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
-      '@tapjs/processinfo': 3.1.12
+      '@tapjs/processinfo': 3.1.13
       '@tapjs/stack': 4.3.3
-      '@tapjs/test': 4.4.11(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@tapjs/test': 4.4.12(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       async-hook-domain: 4.0.1
       diff: 8.0.4
       is-actual-promise: 1.0.2
@@ -3323,38 +3331,38 @@ snapshots:
     dependencies:
       minipass: 7.1.3
 
-  '@tapjs/filter@4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))':
+  '@tapjs/filter@4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))':
     dependencies:
-      '@tapjs/core': 4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@tapjs/core': 4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
 
-  '@tapjs/fixture@4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))':
+  '@tapjs/fixture@4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))':
     dependencies:
-      '@tapjs/core': 4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@tapjs/core': 4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       mkdirp: 3.0.1
-      rimraf: 6.1.4
+      rimraf: 6.1.5
 
-  '@tapjs/intercept@4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))':
+  '@tapjs/intercept@4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))':
     dependencies:
-      '@tapjs/after': 3.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
-      '@tapjs/core': 4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@tapjs/after': 3.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+      '@tapjs/core': 4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@tapjs/stack': 4.3.3
 
-  '@tapjs/mock@4.4.11(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))':
+  '@tapjs/mock@4.4.12(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))':
     dependencies:
-      '@tapjs/after': 3.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
-      '@tapjs/core': 4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@tapjs/after': 3.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+      '@tapjs/core': 4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@tapjs/stack': 4.3.3
       resolve-import: 2.4.2
       walk-up-path: 4.0.0
 
-  '@tapjs/node-serialize@4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))':
+  '@tapjs/node-serialize@4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))':
     dependencies:
-      '@tapjs/core': 4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@tapjs/core': 4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@tapjs/error-serdes': 4.3.2
       '@tapjs/stack': 4.3.3
       tap-parser: 18.3.4
 
-  '@tapjs/processinfo@3.1.12':
+  '@tapjs/processinfo@3.1.13':
     dependencies:
       node-options-to-argv: 1.0.0
       pirates: 4.0.7
@@ -3362,10 +3370,10 @@ snapshots:
       signal-exit: 4.1.0
       uuid: 14.0.3
 
-  '@tapjs/reporter@4.5.1(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@tapjs/test@4.4.11(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))':
+  '@tapjs/reporter@4.5.2(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@tapjs/test@4.4.12(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))':
     dependencies:
-      '@tapjs/config': 5.6.7(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@tapjs/test@4.4.11(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
-      '@tapjs/core': 4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@tapjs/config': 5.6.8(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@tapjs/test@4.4.12(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+      '@tapjs/core': 4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@tapjs/stack': 4.3.3
       chalk: 5.6.2
       ink: 5.2.1(react@18.3.1)
@@ -3386,31 +3394,31 @@ snapshots:
       - react-dom
       - utf-8-validate
 
-  '@tapjs/run@4.5.11(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@tapjs/run@4.5.12(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@isaacs/which': 7.0.4
-      '@tapjs/after': 3.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
-      '@tapjs/before': 4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
-      '@tapjs/config': 5.6.7(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@tapjs/test@4.4.11(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
-      '@tapjs/core': 4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@tapjs/processinfo': 3.1.12
-      '@tapjs/reporter': 4.5.1(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@tapjs/test@4.4.11(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))
-      '@tapjs/spawn': 4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
-      '@tapjs/stdin': 4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
-      '@tapjs/test': 4.4.11(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@tapjs/after': 3.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+      '@tapjs/before': 4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+      '@tapjs/config': 5.6.8(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@tapjs/test@4.4.12(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+      '@tapjs/core': 4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@tapjs/processinfo': 3.1.13
+      '@tapjs/reporter': 4.5.2(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@tapjs/test@4.4.12(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))
+      '@tapjs/spawn': 4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+      '@tapjs/stdin': 4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+      '@tapjs/test': 4.4.12(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       c8: 12.0.0
       chalk: 5.6.2
       chokidar: 4.0.3
       foreground-child: 4.0.3
-      glob: 14.0.3
+      glob: 14.0.9
       minipass: 7.1.3
       mkdirp: 3.0.1
       node-options-to-argv: 1.0.0
       opener: 1.5.2
-      pacote: 21.5.2
-      path-scurry: 3.0.0
+      pacote: 21.5.3
+      path-scurry: 3.0.3
       resolve-import: 2.4.2
-      rimraf: 6.1.4
+      rimraf: 6.1.5
       semver: 7.8.6
       signal-exit: 4.1.0
       tap-parser: 18.3.4
@@ -3430,9 +3438,9 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@tapjs/snapshot@4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@tapjs/snapshot@4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
-      '@tapjs/core': 4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@tapjs/core': 4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       is-actual-promise: 1.0.2
       tcompare: 9.3.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       trivial-deferred: 2.0.0
@@ -3440,42 +3448,42 @@ snapshots:
       - react
       - react-dom
 
-  '@tapjs/spawn@4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))':
+  '@tapjs/spawn@4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))':
     dependencies:
-      '@tapjs/core': 4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@tapjs/core': 4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
 
   '@tapjs/stack@4.3.3': {}
 
-  '@tapjs/stdin@4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))':
+  '@tapjs/stdin@4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))':
     dependencies:
-      '@tapjs/core': 4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@tapjs/core': 4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
 
-  '@tapjs/test@4.4.11(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@tapjs/test@4.4.12(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@isaacs/ts-node-temp-fork-for-pr-2009': 10.9.7(@types/node@24.19.5)(typescript@5.9.3)
-      '@tapjs/after': 3.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
-      '@tapjs/after-each': 4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
-      '@tapjs/asserts': 4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@tapjs/before': 4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
-      '@tapjs/before-each': 4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
-      '@tapjs/chdir': 3.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
-      '@tapjs/core': 4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@tapjs/filter': 4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
-      '@tapjs/fixture': 4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
-      '@tapjs/intercept': 4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
-      '@tapjs/mock': 4.4.11(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
-      '@tapjs/node-serialize': 4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
-      '@tapjs/snapshot': 4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@tapjs/spawn': 4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
-      '@tapjs/stdin': 4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
-      '@tapjs/typescript': 3.5.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/node@24.19.5)(typescript@5.9.3)
-      '@tapjs/worker': 4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
-      glob: 14.0.3
+      '@tapjs/after': 3.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+      '@tapjs/after-each': 4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+      '@tapjs/asserts': 4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@tapjs/before': 4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+      '@tapjs/before-each': 4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+      '@tapjs/chdir': 3.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+      '@tapjs/core': 4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@tapjs/filter': 4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+      '@tapjs/fixture': 4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+      '@tapjs/intercept': 4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+      '@tapjs/mock': 4.4.12(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+      '@tapjs/node-serialize': 4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+      '@tapjs/snapshot': 4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@tapjs/spawn': 4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+      '@tapjs/stdin': 4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+      '@tapjs/typescript': 3.5.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/node@24.19.5)(typescript@5.9.3)
+      '@tapjs/worker': 4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+      glob: 14.0.9
       jackspeak: 4.2.3
       mkdirp: 3.0.1
       package-json-from-dist: 1.0.1
       resolve-import: 2.4.2
-      rimraf: 6.1.4
+      rimraf: 6.1.5
       sync-content: 2.0.5
       tap-parser: 18.3.4
       tshy: 4.1.4
@@ -3488,27 +3496,27 @@ snapshots:
       - react
       - react-dom
 
-  '@tapjs/typescript@3.5.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/node@24.19.5)(typescript@5.9.3)':
+  '@tapjs/typescript@3.5.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/node@24.19.5)(typescript@5.9.3)':
     dependencies:
       '@isaacs/ts-node-temp-fork-for-pr-2009': 10.9.7(@types/node@24.19.5)(typescript@5.9.3)
-      '@tapjs/core': 4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@tapjs/core': 4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
     transitivePeerDependencies:
       - '@swc/core'
       - '@swc/wasm'
       - '@types/node'
       - typescript
 
-  '@tapjs/worker@4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))':
+  '@tapjs/worker@4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))':
     dependencies:
-      '@tapjs/core': 4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@tapjs/core': 4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
 
-  '@tsconfig/node14@14.1.9': {}
+  '@tsconfig/node14@14.1.10': {}
 
-  '@tsconfig/node16@16.1.9': {}
+  '@tsconfig/node16@16.1.10': {}
 
-  '@tsconfig/node18@18.2.7': {}
+  '@tsconfig/node18@18.2.8': {}
 
-  '@tsconfig/node20@20.1.10': {}
+  '@tsconfig/node20@20.1.11': {}
 
   '@tsconfig/node24@24.0.6': {}
 
@@ -3588,9 +3596,9 @@ snapshots:
 
   acorn-walk@8.3.5:
     dependencies:
-      acorn: 8.19.0
+      acorn: 8.19.2
 
-  acorn@8.19.0: {}
+  acorn@8.19.2: {}
 
   agent-base@7.1.4: {}
 
@@ -3643,7 +3651,7 @@ snapshots:
 
   before-after-hook@4.0.0: {}
 
-  brace-expansion@5.0.12:
+  brace-expansion@5.1.4:
     dependencies:
       balanced-match: 4.0.4
 
@@ -3679,7 +3687,7 @@ snapshots:
       istanbul-reports: 3.2.0
       test-exclude: 8.0.0
       v8-to-istanbul: 9.3.0
-      yargs: 18.2.0
+      yargs: 18.2.1
       yargs-parser: 21.1.1
 
   cac@7.1.1: {}
@@ -3688,13 +3696,13 @@ snapshots:
     dependencies:
       '@npmcli/fs': 5.0.0
       fs-minipass: 3.0.3
-      glob: 13.0.6
-      lru-cache: 11.5.3
+      glob: 13.0.7
+      lru-cache: 11.6.0
       minipass: 7.1.3
       minipass-collect: 2.0.1
       minipass-flush: 1.0.7
       minipass-pipeline: 1.2.4
-      p-map: 7.1.1
+      p-map: 7.1.2
       ssri: 13.0.1
 
   callsites@3.1.0: {}
@@ -3858,7 +3866,7 @@ snapshots:
     optionalDependencies:
       typescript: 5.9.3
 
-  cross-spawn@7.0.6:
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -3916,7 +3924,7 @@ snapshots:
 
   es-toolkit@1.47.0: {}
 
-  es-toolkit@1.53.1: {}
+  es-toolkit@1.54.0: {}
 
   escalade@3.2.0: {}
 
@@ -3975,7 +3983,7 @@ snapshots:
 
   foreground-child@3.3.1:
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       signal-exit: 4.1.0
 
   foreground-child@4.0.3:
@@ -4034,23 +4042,28 @@ snapshots:
     dependencies:
       git-up: 8.1.1
 
-  glob@13.0.6:
+  glob@13.0.7:
     dependencies:
       minimatch: 10.2.6
       minipass: 7.1.3
       path-scurry: 2.0.2
 
-  glob@14.0.3:
+  glob@14.0.9:
     dependencies:
-      minimatch: 11.0.4
+      minimatch: 11.0.13
       minipass: 7.1.3
-      path-scurry: 3.0.0
+      path-scurry: 3.0.3
+
+  glob@15.0.5:
+    dependencies:
+      minimatch: 11.0.13
+      path-scurry: 4.1.2
 
   global-directory@5.0.0:
     dependencies:
       ini: 6.0.0
 
-  graceful-fs@4.2.11: {}
+  graceful-fs@4.2.12: {}
 
   handlebars@4.7.9:
     dependencies:
@@ -4071,7 +4084,7 @@ snapshots:
 
   hosted-git-info@9.0.3:
     dependencies:
-      lru-cache: 11.5.3
+      lru-cache: 11.6.0
 
   html-escaper@2.0.2: {}
 
@@ -4146,7 +4159,7 @@ snapshots:
       cli-cursor: 4.0.0
       cli-truncate: 4.0.0
       code-excerpt: 4.0.0
-      es-toolkit: 1.53.1
+      es-toolkit: 1.54.0
       indent-string: 5.0.0
       is-in-ci: 1.0.0
       patch-console: 2.0.0
@@ -4160,7 +4173,7 @@ snapshots:
       type-fest: 4.41.0
       widest-line: 5.0.0
       wrap-ansi: 9.0.2
-      ws: 8.22.1
+      ws: 8.23.2
       yoga-layout: 3.2.1
     transitivePeerDependencies:
       - bufferutil
@@ -4168,7 +4181,7 @@ snapshots:
 
   ip-address@10.2.0: {}
 
-  ip-address@10.7.6: {}
+  ip-address@10.7.7: {}
 
   is-actual-promise@1.0.2: {}
 
@@ -4318,7 +4331,7 @@ snapshots:
 
   lru-cache@10.4.3: {}
 
-  lru-cache@11.5.3: {}
+  lru-cache@11.6.0: {}
 
   lru-cache@7.18.3: {}
 
@@ -4361,12 +4374,12 @@ snapshots:
 
   minimatch@10.2.6:
     dependencies:
-      brace-expansion: 5.0.12
+      brace-expansion: 5.1.4
 
-  minimatch@11.0.4:
+  minimatch@11.0.13:
     dependencies:
-      '@isaacs/nonrecursive-glob-match': 1.0.3
-      brace-expansion: 5.0.12
+      '@isaacs/nonrecursive-glob-match': 1.1.0
+      brace-expansion: 5.1.4
 
   minimist@1.2.8: {}
 
@@ -4428,11 +4441,11 @@ snapshots:
     dependencies:
       env-paths: 2.2.1
       exponential-backoff: 3.1.3
-      graceful-fs: 4.2.11
+      graceful-fs: 4.2.12
       nopt: 9.0.0
       proc-log: 6.1.0
       semver: 7.8.6
-      tar: 7.5.22
+      tar: 7.5.24
       tinyglobby: 0.2.17
       undici: 6.29.2
       which: 6.0.1
@@ -4546,7 +4559,7 @@ snapshots:
     dependencies:
       p-limit: 3.1.0
 
-  p-map@7.1.1: {}
+  p-map@7.1.2: {}
 
   pac-proxy-agent@8.0.0:
     dependencies:
@@ -4569,13 +4582,13 @@ snapshots:
 
   package-json-from-dist@1.0.1: {}
 
-  pacote@21.5.2:
+  pacote@21.5.3:
     dependencies:
       '@gar/promise-retry': 1.0.3
       '@npmcli/git': 7.0.2
       '@npmcli/installed-package-contents': 4.0.0
       '@npmcli/package-json': 7.0.5
-      '@npmcli/promise-spawn': 9.0.2
+      '@npmcli/promise-spawn': 9.0.3
       '@npmcli/run-script': 10.0.4
       cacache: 20.0.4
       fs-minipass: 3.0.3
@@ -4587,7 +4600,7 @@ snapshots:
       proc-log: 6.1.0
       sigstore: 4.1.1
       ssri: 13.0.1
-      tar: 7.5.22
+      tar: 7.5.24
     transitivePeerDependencies:
       - supports-color
 
@@ -4619,13 +4632,15 @@ snapshots:
 
   path-scurry@2.0.2:
     dependencies:
-      lru-cache: 11.5.3
+      lru-cache: 11.6.0
       minipass: 7.1.3
 
-  path-scurry@3.0.0:
+  path-scurry@3.0.3:
     dependencies:
-      lru-cache: 11.5.3
+      lru-cache: 11.6.0
       minipass: 7.1.3
+
+  path-scurry@4.1.2: {}
 
   pathe@2.0.3: {}
 
@@ -4795,7 +4810,7 @@ snapshots:
 
   resolve-import@2.4.2:
     dependencies:
-      glob: 14.0.3
+      glob: 14.0.9
       walk-up-path: 4.0.0
 
   resolve-pkg-maps@1.0.0: {}
@@ -4814,9 +4829,9 @@ snapshots:
 
   rfdc@1.4.1: {}
 
-  rimraf@6.1.4:
+  rimraf@6.1.5:
     dependencies:
-      glob: 14.0.3
+      glob: 15.0.5
       package-json-from-dist: 1.0.1
 
   rolldown-plugin-dts@0.31.0(rolldown@1.5.0)(typescript@5.9.3):
@@ -4912,7 +4927,7 @@ snapshots:
     dependencies:
       agent-base: 7.1.4
       debug: 4.4.3
-      socks: 2.8.10
+      socks: 2.8.11
     transitivePeerDependencies:
       - supports-color
 
@@ -4924,9 +4939,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  socks@2.8.10:
+  socks@2.8.11:
     dependencies:
-      ip-address: 10.7.6
+      ip-address: 10.7.7
       smart-buffer: 4.2.0
 
   socks@2.8.9:
@@ -5019,10 +5034,10 @@ snapshots:
 
   sync-content@2.0.5:
     dependencies:
-      glob: 14.0.3
+      glob: 14.0.9
       mkdirp: 3.0.1
-      path-scurry: 3.0.0
-      rimraf: 6.1.4
+      path-scurry: 3.0.3
+      rimraf: 6.1.5
 
   tap-parser@18.3.4:
     dependencies:
@@ -5034,27 +5049,27 @@ snapshots:
       yaml: 2.9.1
       yaml-types: 0.4.0(yaml@2.9.1)
 
-  tap@21.8.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(typescript@5.9.3):
+  tap@21.8.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(typescript@5.9.3):
     dependencies:
-      '@tapjs/after': 3.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
-      '@tapjs/after-each': 4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
-      '@tapjs/asserts': 4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@tapjs/before': 4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
-      '@tapjs/before-each': 4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
-      '@tapjs/chdir': 3.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
-      '@tapjs/core': 4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@tapjs/filter': 4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
-      '@tapjs/fixture': 4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
-      '@tapjs/intercept': 4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
-      '@tapjs/mock': 4.4.11(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
-      '@tapjs/node-serialize': 4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
-      '@tapjs/run': 4.5.11(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@tapjs/snapshot': 4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@tapjs/spawn': 4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
-      '@tapjs/stdin': 4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
-      '@tapjs/test': 4.4.11(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@tapjs/typescript': 3.5.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/node@24.19.5)(typescript@5.9.3)
-      '@tapjs/worker': 4.3.13(@tapjs/core@4.6.1(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+      '@tapjs/after': 3.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+      '@tapjs/after-each': 4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+      '@tapjs/asserts': 4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@tapjs/before': 4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+      '@tapjs/before-each': 4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+      '@tapjs/chdir': 3.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+      '@tapjs/core': 4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@tapjs/filter': 4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+      '@tapjs/fixture': 4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+      '@tapjs/intercept': 4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+      '@tapjs/mock': 4.4.12(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+      '@tapjs/node-serialize': 4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+      '@tapjs/run': 4.5.12(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@tapjs/snapshot': 4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@tapjs/spawn': 4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+      '@tapjs/stdin': 4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+      '@tapjs/test': 4.4.12(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@tapjs/typescript': 3.5.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/node@24.19.5)(typescript@5.9.3)
+      '@tapjs/worker': 4.3.14(@tapjs/core@4.6.2(@types/node@24.19.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
       resolve-import: 2.4.2
     transitivePeerDependencies:
       - '@swc/core'
@@ -5070,7 +5085,7 @@ snapshots:
       - typescript
       - utf-8-validate
 
-  tar@7.5.22:
+  tar@7.5.24:
     dependencies:
       '@isaacs/fs-minipass': 4.0.1
       chownr: 3.0.0
@@ -5089,7 +5104,7 @@ snapshots:
   test-exclude@8.0.0:
     dependencies:
       '@istanbuljs/schema': 0.1.6
-      glob: 13.0.6
+      glob: 13.0.7
       minimatch: 10.2.6
 
   thread-stream@4.2.0:
@@ -5145,13 +5160,13 @@ snapshots:
       chalk: 5.6.2
       chokidar: 4.0.3
       foreground-child: 4.0.3
-      glob: 14.0.3
+      glob: 14.0.9
       jsonc-simple-parser: 3.0.0
-      minimatch: 11.0.4
+      minimatch: 11.0.13
       mkdirp: 3.0.1
       polite-json: 5.0.0
       resolve-import: 2.4.2
-      rimraf: 6.1.4
+      rimraf: 6.1.5
       sync-content: 2.0.5
       typescript: 6.0.3
       walk-up-path: 4.0.0
@@ -5251,7 +5266,7 @@ snapshots:
       string-width: 7.2.0
       strip-ansi: 7.2.0
 
-  ws@8.22.1: {}
+  ws@8.23.2: {}
 
   wsl-utils@0.3.1:
     dependencies:
@@ -5286,7 +5301,7 @@ snapshots:
       y18n: 5.0.8
       yargs-parser: 21.1.1
 
-  yargs@18.2.0:
+  yargs@18.2.1:
     dependencies:
       cliui: 9.0.1
       escalade: 3.2.0
